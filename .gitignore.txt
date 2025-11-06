@@ -1,26 +1,12 @@
-# Unity
-[Ll]ibrary/
-[Tt]emp/
-[Oo]bj/
-[Bb]uilds/**/Build/
-[Bb]uilds/**/TemplateData/
-[Bb]uild/
-[Ll]ogs/
-[Mm]emoryCaptures/
+# Archivos y carpetas que NO deben subirse
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
 UserSettings/
-sysinfo.txt
-
-# OS
-.DS_Store
-Thumbs.db
-
-# VS/VSCode
 .vs/
-.vscode/
+.idea/
 *.csproj
 *.sln
-*.user
-*.unityproj
-*.pidb
-*.svd
-*.pdb
