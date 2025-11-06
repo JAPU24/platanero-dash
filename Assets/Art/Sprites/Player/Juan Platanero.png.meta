@@ -1,0 +1,936 @@
+fileFormatVersion: 2
+guid: d2ed732c59897734f93917bb787d2952
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4936691021096437540
+    second: Juan Platanero_0
+  - first:
+      213: -8958143241928980640
+    second: Juan Platanero_1
+  - first:
+      213: -7782958048177634154
+    second: Juan Platanero_2
+  - first:
+      213: -1842347759413664800
+    second: Juan Platanero_3
+  - first:
+      213: -438098910860576418
+    second: Juan Platanero_4
+  - first:
+      213: -7395193970323060196
+    second: Juan Platanero_5
+  - first:
+      213: -5897147172627801748
+    second: Juan Platanero_6
+  - first:
+      213: 5823185912718793947
+    second: Juan Platanero_7
+  - first:
+      213: 1255353619439570308
+    second: Juan Platanero_8
+  - first:
+      213: -1037361186615546810
+    second: Juan Platanero_9
+  - first:
+      213: -2214439663791793015
+    second: Juan Platanero_10
+  - first:
+      213: -6848846550384462538
+    second: Juan Platanero_11
+  - first:
+      213: 1644447804346823279
+    second: Juan Platanero_12
+  - first:
+      213: -5826602650630654427
+    second: Juan Platanero_13
+  - first:
+      213: -8204669003845130996
+    second: Juan Platanero_14
+  - first:
+      213: 8827368263043739670
+    second: Juan Platanero_15
+  - first:
+      213: 7874020095036298263
+    second: Juan Platanero_16
+  - first:
+      213: -6052215563910274793
+    second: Juan Platanero_17
+  - first:
+      213: 1841900099723201145
+    second: Juan Platanero_18
+  - first:
+      213: 8165377427425467522
+    second: Juan Platanero_19
+  - first:
+      213: 6796173479329565511
+    second: Juan Platanero_20
+  - first:
+      213: 7020782360307104501
+    second: Juan Platanero_21
+  - first:
+      213: 777749716509455872
+    second: Juan Platanero_22
+  - first:
+      213: 2373070557729106160
+    second: Juan Platanero_23
+  - first:
+      213: -1371211852244611403
+    second: Juan Platanero_24
+  - first:
+      213: 5901543579040989540
+    second: Juan Platanero_25
+  - first:
+      213: 4669220753607559259
+    second: Juan Platanero_26
+  - first:
+      213: -7458964421646204348
+    second: Juan Platanero_27
+  - first:
+      213: 4385639474201881625
+    second: Juan Platanero_28
+  - first:
+      213: 5604333477074850106
+    second: Juan Platanero_29
+  - first:
+      213: -2852339015030404081
+    second: Juan Platanero_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Juan Platanero_0
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 393
+        width: 31
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4274056f356a28440800000000000000
+      internalID: 4936691021096437540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 393
+        width: 31
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067c1c90f284ea380800000000000000
+      internalID: -8958143241928980640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_2
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 393
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694ca9c14e06df390800000000000000
+      internalID: -7782958048177634154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_3
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 393
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e36967597aae66e0800000000000000
+      internalID: -1842347759413664800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_4
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 319
+        width: 37
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e597ba99c5f8be9f0800000000000000
+      internalID: -438098910860576418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_5
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 319
+        width: 33
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a88c1f34efe5990800000000000000
+      internalID: -7395193970323060196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_6
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 319
+        width: 28
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69125314ef192ea0800000000000000
+      internalID: -5897147172627801748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_7
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 319
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc99ac2cbc10d050800000000000000
+      internalID: 5823185912718793947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_8
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 319
+        width: 27
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d423a3779eb6110800000000000000
+      internalID: 1255353619439570308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_9
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 319
+        width: 34
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ca0083f7d8a91f0800000000000000
+      internalID: -1037361186615546810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_10
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 245
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c972fbbdab441e0800000000000000
+      internalID: -2214439663791793015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_11
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 245
+        width: 40
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635bc23695204f0a0800000000000000
+      internalID: -6848846550384462538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_12
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 245
+        width: 40
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6273cdb09042d610800000000000000
+      internalID: 1644447804346823279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_13
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 245
+        width: 42
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5267fc982cfb32fa0800000000000000
+      internalID: -5826602650630654427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_14
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 245
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05272ed209232e80800000000000000
+      internalID: -8204669003845130996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_15
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 245
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61077447aac118a70800000000000000
+      internalID: 8827368263043739670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_16
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 171
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7141deede83264d60800000000000000
+      internalID: 7874020095036298263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_17
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 171
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711a909b206320ca0800000000000000
+      internalID: -6052215563910274793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_18
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 171
+        width: 28
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a02c3c16ebf8910800000000000000
+      internalID: 1841900099723201145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_19
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 171
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c10ba128f315170800000000000000
+      internalID: 8165377427425467522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_20
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 171
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b8e5395cbd05e50800000000000000
+      internalID: 6796173479329565511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_21
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 171
+        width: 28
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fafe67eb54de6160800000000000000
+      internalID: 7020782360307104501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_22
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 97
+        width: 27
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006f4b81f3f1bca00800000000000000
+      internalID: 777749716509455872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_23
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 97
+        width: 29
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8a1646917dee020800000000000000
+      internalID: 2373070557729106160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_24
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 97
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be872bd51a78fce0800000000000000
+      internalID: -1371211852244611403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_25
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 105
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461c93f0e9e76e150800000000000000
+      internalID: 5901543579040989540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_26
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 102
+        width: 31
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5809ac69876cc040800000000000000
+      internalID: 4669220753607559259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_27
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 97
+        width: 33
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4424087b06f6c7890800000000000000
+      internalID: -7458964421646204348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_28
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 23
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91cebbc9ddbecdc30800000000000000
+      internalID: 4385639474201881625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_29
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 23
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3150e7ba9796cd40800000000000000
+      internalID: 5604333477074850106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Juan Platanero_30
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 23
+        width: 30
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c002637c47a68d0800000000000000
+      internalID: -2852339015030404081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Juan Platanero_0: 4936691021096437540
+      Juan Platanero_1: -8958143241928980640
+      Juan Platanero_10: -2214439663791793015
+      Juan Platanero_11: -6848846550384462538
+      Juan Platanero_12: 1644447804346823279
+      Juan Platanero_13: -5826602650630654427
+      Juan Platanero_14: -8204669003845130996
+      Juan Platanero_15: 8827368263043739670
+      Juan Platanero_16: 7874020095036298263
+      Juan Platanero_17: -6052215563910274793
+      Juan Platanero_18: 1841900099723201145
+      Juan Platanero_19: 8165377427425467522
+      Juan Platanero_2: -7782958048177634154
+      Juan Platanero_20: 6796173479329565511
+      Juan Platanero_21: 7020782360307104501
+      Juan Platanero_22: 777749716509455872
+      Juan Platanero_23: 2373070557729106160
+      Juan Platanero_24: -1371211852244611403
+      Juan Platanero_25: 5901543579040989540
+      Juan Platanero_26: 4669220753607559259
+      Juan Platanero_27: -7458964421646204348
+      Juan Platanero_28: 4385639474201881625
+      Juan Platanero_29: 5604333477074850106
+      Juan Platanero_3: -1842347759413664800
+      Juan Platanero_30: -2852339015030404081
+      Juan Platanero_4: -438098910860576418
+      Juan Platanero_5: -7395193970323060196
+      Juan Platanero_6: -5897147172627801748
+      Juan Platanero_7: 5823185912718793947
+      Juan Platanero_8: 1255353619439570308
+      Juan Platanero_9: -1037361186615546810
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

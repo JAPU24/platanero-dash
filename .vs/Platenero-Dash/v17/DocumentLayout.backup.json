@@ -1,0 +1,522 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NumberTech\\Platenero-Dash\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|c:\\users\\numbertech\\platenero-dash\\assets\\scripts\\powerupvida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\powerupvida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|c:\\users\\numbertech\\platenero-dash\\assets\\scripts\\powerupbanana.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\powerupbanana.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\rollingsaw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\rollingsaw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\biomasoundtrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\biomasoundtrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\cocunutprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\cocunutprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\cocunutturrent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\cocunutturrent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\gamemaganer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemaganer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\hudmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\hudmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\bossmedusa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bossmedusa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\bosscacique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bosscacique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\checkpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\checkpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\enemyheadboss3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemyheadboss3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\enemyheadboss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemyheadboss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\bossbeetle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bossbeetle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\falldetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\falldetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\enemyheadboss1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemyheadboss1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\goal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\goal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\fallingrock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\fallingrock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\enemysnake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemysnake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\rocktrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\rocktrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\enemyhead.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemyhead.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\gameovermenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gameovermenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\piranhajump.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\piranhajump.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\victorymenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\victorymenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\enemypatrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemypatrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\bossmusictrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bossmusictrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\collectablecoin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\collectablecoin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|C:\\Users\\NumberTech\\Platenero-Dash\\assets\\scripts\\paralaxbackgroung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7C40187-D556-C30F-8967-BA03260CB10D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\paralaxbackgroung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PowerUpVida.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\PowerUpVida.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PowerUpVida.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\PowerUpVida.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PowerUpVida.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T01:54:59.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RollingSaw.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\RollingSaw.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\RollingSaw.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\RollingSaw.cs",
+              "RelativeToolTip": "Assets\\Scripts\\RollingSaw.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T00:15:07.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BiomaSoundTrigger.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\BiomaSoundTrigger.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BiomaSoundTrigger.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\BiomaSoundTrigger.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BiomaSoundTrigger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T23:59:28.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CocunutProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\CocunutProjectile.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CocunutProjectile.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\CocunutProjectile.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CocunutProjectile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T22:49:26.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EnemyHeadBoss3.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\EnemyHeadBoss3.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyHeadBoss3.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\EnemyHeadBoss3.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnemyHeadBoss3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T22:52:57.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BossMedusa.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\BossMedusa.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BossMedusa.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\BossMedusa.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BossMedusa.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAkwLYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T22:27:59.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BossCacique.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\BossCacique.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BossCacique.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\BossCacique.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BossCacique.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAIwFsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T01:48:13.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PiranhaJump.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\PiranhaJump.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PiranhaJump.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\PiranhaJump.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PiranhaJump.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwC0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T23:36:35.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Checkpoint.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\Checkpoint.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Checkpoint.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\Checkpoint.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Checkpoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T03:06:10.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EnemyHeadBoss.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\EnemyHeadBoss.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyHeadBoss.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\EnemyHeadBoss.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnemyHeadBoss.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T02:18:18.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PowerUpBanana.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\PowerUpBanana.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PowerUpBanana.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\PowerUpBanana.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PowerUpBanana.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T01:25:15.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CocunutTurrent.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\CocunutTurrent.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CocunutTurrent.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\CocunutTurrent.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CocunutTurrent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T22:51:24.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HUDManager.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\HUDManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\HUDManager.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\HUDManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\HUDManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T02:19:05.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GameMaganer.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\GameMaganer.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameMaganer.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\GameMaganer.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameMaganer.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwC8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T02:03:09.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Enemy.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\Enemy.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\Enemy.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T01:18:55.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FallDetector.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\FallDetector.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FallDetector.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\FallDetector.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FallDetector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T22:51:11.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BossBeetle.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\BossBeetle.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BossBeetle.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\BossBeetle.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BossBeetle.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAIwFEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T01:22:44.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FallingRock.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\FallingRock.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FallingRock.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\FallingRock.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FallingRock.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T01:13:53.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EnemyHeadBoss1.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\EnemyHeadBoss1.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyHeadBoss1.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\EnemyHeadBoss1.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnemyHeadBoss1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T01:24:36.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EnemySnake.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\EnemySnake.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemySnake.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\EnemySnake.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnemySnake.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T01:35:14.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Goal.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\Goal.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Goal.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\Goal.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Goal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T23:46:15.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RockTrigger.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\RockTrigger.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\RockTrigger.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\RockTrigger.cs",
+              "RelativeToolTip": "Assets\\Scripts\\RockTrigger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T01:14:57.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GameOverMenu.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\GameOverMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameOverMenu.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\GameOverMenu.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameOverMenu.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwCsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T01:54:21.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\MainMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MainMenu.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\MainMenu.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MainMenu.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAIwCMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T02:46:58.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EnemyHead.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\EnemyHead.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyHead.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\EnemyHead.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnemyHead.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T01:41:18.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "VictoryMenu.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\VictoryMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\VictoryMenu.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\VictoryMenu.cs",
+              "RelativeToolTip": "Assets\\Scripts\\VictoryMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T01:47:13.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CollectableCoin.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\CollectableCoin.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CollectableCoin.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\CollectableCoin.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CollectableCoin.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T00:23:16.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EnemyPatrol.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\EnemyPatrol.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyPatrol.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\EnemyPatrol.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnemyPatrol.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAADgvzMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T00:03:25.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BossMusicTrigger.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\BossMusicTrigger.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BossMusicTrigger.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\BossMusicTrigger.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BossMusicTrigger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T03:09:52.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ParalaxBackgroung.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\ParalaxBackgroung.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ParalaxBackgroung.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\ParalaxBackgroung.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ParalaxBackgroung.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T22:16:54.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerController.cs",
+              "ToolTip": "C:\\Users\\NumberTech\\Platenero-Dash\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwFcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T00:43:55.989Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

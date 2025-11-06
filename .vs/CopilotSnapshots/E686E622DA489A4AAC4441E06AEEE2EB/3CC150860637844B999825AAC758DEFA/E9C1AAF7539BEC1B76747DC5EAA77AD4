@@ -1,0 +1,78 @@
+﻿/*
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+// Clase que gestiona el estado global del juego (vidas, monedas y navegación entre escenas).
+// Implementa un singleton para que exista una única instancia accesible desde cualquier script.
+public class GameManager : MonoBehaviour
+{
+    // Instancia pública estática del singleton para acceso global.
+    public static GameManager Instance; // Singleton: para acceder desde cualquier script
+
+    [Header("Datos del jugador")]
+    // Número de vidas que tiene el jugador. Se inicializa en 3 por defecto.
+    public int lives = 3;
+    // Cantidad de monedas recolectadas por el jugador.
+    public int coins = 0;
+
+    [Header("Configuración de juego")]
+    // Nombre de la primera escena/nivel que se cargará al reiniciar el juego.
+    public string firstLevel = "Level1";
+    // Nombre de la escena que se carga cuando se agotan las vidas (pantalla de Game Over).
+    public string gameOverScene = "GameOver";
+
+    // Awake se ejecuta antes de Start. Aquí se inicializa el singleton y se asegura que
+    // el GameManager no se destruya al cambiar de escena.
+    void Awake()
+    {
+        // Si no existe una instancia previa, esta se convierte en la instancia única.
+        if (Instance == null)
+        {
+            Instance = this;
+            // Evita que el GameObject que contiene este componente se destruya al cargar otra escena.
+            DontDestroyOnLoad(gameObject);
+        }
+        else
+        {
+            // Si ya existe una instancia, destruimos la duplicada para mantener el singleton.
+            Destroy(gameObject);
+        }
+    }
+
+    // Añadir monedas: incrementa el contador de monedas y muestra un mensaje en consola.
+    public void AddCoin(int amount)
+    {
+        coins += amount;
+        Debug.Log("Monedas: " + coins);
+    }
+
+    // Quitar vida: reduce el número de vidas y decide si reiniciar el nivel o ir a Game Over.
+    public void LoseLife()
+    {
+        lives--;
+        Debug.Log("Vidas: " + lives);
+
+        if (lives <= 0)
+        {
+            // Si las vidas llegan a 0 o menos, cargamos la escena de Game Over.
+            SceneManager.LoadScene(gameOverScene);
+            // Reiniciamos los contadores para cuando el jugador vuelva a iniciar una partida nueva.
+            lives = 3;
+            coins = 0;
+        }
+        else
+        {
+            // Si aún quedan vidas, simplemente recargamos el nivel actual para reiniciar al jugador.
+            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+        }
+    }
+
+    // Reiniciar juego desde cero: restablece vidas y monedas y carga la primera escena.
+    public void ResetGame()
+    {
+        lives = 3;
+        coins = 0;
+        SceneManager.LoadScene(firstLevel);
+    }
+}
+*/

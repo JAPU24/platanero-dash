@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: a4850f598cf1f5c4185d8d793f2e06ff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2608100714794083919
+    second: Boss1.1_0
+  - first:
+      213: -3045824576569832435
+    second: Boss1.1_1
+  - first:
+      213: -4354459942780077497
+    second: Boss1.1_2
+  - first:
+      213: 3484607057694737235
+    second: Boss1.1_3
+  - first:
+      213: 4438362534703874789
+    second: Boss1.1_4
+  - first:
+      213: 6959663068452133425
+    second: Boss1.1_5
+  - first:
+      213: 8879364940287042211
+    second: Boss1.1_6
+  - first:
+      213: -3208884839996295654
+    second: Boss1.1_7
+  - first:
+      213: -2085730441972463498
+    second: Boss1.1_8
+  - first:
+      213: -4675221100007812099
+    second: Boss1.1_9
+  - first:
+      213: 5154291563844467427
+    second: Boss1.1_10
+  - first:
+      213: -3123720867921253934
+    second: Boss1.1_11
+  - first:
+      213: -368557337125433834
+    second: Boss1.1_12
+  - first:
+      213: -2439773687253229085
+    second: Boss1.1_13
+  - first:
+      213: -7699241479313511661
+    second: Boss1.1_14
+  - first:
+      213: -791623388335840666
+    second: Boss1.1_15
+  - first:
+      213: 1718599900775757336
+    second: Boss1.1_16
+  - first:
+      213: -7403553383206081980
+    second: Boss1.1_17
+  - first:
+      213: 4185905202002859322
+    second: Boss1.1_18
+  - first:
+      213: 2748380689049563877
+    second: Boss1.1_19
+  - first:
+      213: -3845376210441782673
+    second: Boss1.1_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss1.1_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 240
+        width: 76
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f466eb328c5d13420800000000000000
+      internalID: 2608100714794083919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss1.1_1
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 240
+        width: 80
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c86616fae0bb5d0800000000000000
+      internalID: -3045824576569832435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss1.1_2
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 309
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74afce1c0c9d193c0800000000000000
+      internalID: -4354459942780077497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss1.1_3
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 240
+        width: 80
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353c6bf18afcb5030800000000000000
+      internalID: 3484607057694737235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss1.1_4
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 304
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e24d69b53b389d30800000000000000
+      internalID: 4438362534703874789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss1.1_5
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 240
+        width: 80
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a9e77dfa0b59060800000000000000
+      internalID: 6959663068452133425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss1.1_6
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 240
+        width: 93
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a2edd84e57d93b70800000000000000
+      internalID: 8879364940287042211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss1.1_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 126
+        width: 69
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1672ea4d30c773d0800000000000000
+      internalID: -3208884839996295654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss1.1_8
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 127
+        width: 72
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6784305b63ffd03e0800000000000000
+      internalID: -2085730441972463498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss1.1_9
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 190
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df39f9f0e274e1fb0800000000000000
+      internalID: -4675221100007812099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss1.1_10
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 128
+        width: 72
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eafdb36ed8b78740800000000000000
+      internalID: 5154291563844467427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss1.1_11
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 127
+        width: 80
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9241abb6056a4d0800000000000000
+      internalID: -3123720867921253934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss1.1_12
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 127
+        width: 73
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e4649fd0f92eaf0800000000000000
+      internalID: -368557337125433834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss1.1_13
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 12
+        width: 72
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e12de602ce242ed0800000000000000
+      internalID: -2439773687253229085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss1.1_14
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 11
+        width: 80
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ba099baacc62590800000000000000
+      internalID: -7699241479313511661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss1.1_15
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 81
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 662e956f8b69305f0800000000000000
+      internalID: -791623388335840666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss1.1_16
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 79
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816b2c41181b9d710800000000000000
+      internalID: 1718599900775757336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss1.1_17
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 12
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a2c567c6b414990800000000000000
+      internalID: -7403553383206081980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss1.1_18
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 75
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3517d47a92571a30800000000000000
+      internalID: 4185905202002859322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss1.1_19
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 12
+        width: 80
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2b756dca5342620800000000000000
+      internalID: 2748380689049563877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss1.1_20
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 11
+        width: 96
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a31e4d5ba72aac0800000000000000
+      internalID: -3845376210441782673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss1.1_0: 2608100714794083919
+      Boss1.1_1: -3045824576569832435
+      Boss1.1_10: 5154291563844467427
+      Boss1.1_11: -3123720867921253934
+      Boss1.1_12: -368557337125433834
+      Boss1.1_13: -2439773687253229085
+      Boss1.1_14: -7699241479313511661
+      Boss1.1_15: -791623388335840666
+      Boss1.1_16: 1718599900775757336
+      Boss1.1_17: -7403553383206081980
+      Boss1.1_18: 4185905202002859322
+      Boss1.1_19: 2748380689049563877
+      Boss1.1_2: -4354459942780077497
+      Boss1.1_20: -3845376210441782673
+      Boss1.1_3: 3484607057694737235
+      Boss1.1_4: 4438362534703874789
+      Boss1.1_5: 6959663068452133425
+      Boss1.1_6: 8879364940287042211
+      Boss1.1_7: -3208884839996295654
+      Boss1.1_8: -2085730441972463498
+      Boss1.1_9: -4675221100007812099
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

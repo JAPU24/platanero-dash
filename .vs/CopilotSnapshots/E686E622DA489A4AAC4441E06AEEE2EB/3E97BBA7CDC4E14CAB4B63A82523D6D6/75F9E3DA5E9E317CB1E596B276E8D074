@@ -1,0 +1,64 @@
+﻿using UnityEngine;
+using UnityEngine.SceneManagement;
+
+public class GameManager : MonoBehaviour
+{
+    public static GameManager Instance; // Singleton: para acceder desde cualquier script
+
+    [Header("Datos del jugador")]
+    public int lives = 3;
+    public int coins = 0;
+
+    [Header("Configuración de juego")]
+    public string firstLevel = "Level1";
+    public string gameOverScene = "GameOver";
+
+    void Awake()
+    {
+        // Evita duplicados y mantiene el GameManager entre escenas
+        if (Instance == null)
+        {
+            Instance = this;
+            DontDestroyOnLoad(gameObject);
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
+    }
+
+    // Añadir monedas
+    public void AddCoin(int amount)
+    {
+        coins += amount;
+        Debug.Log("Monedas: " + coins);
+    }
+
+    //  Quitar vida
+    public void LoseLife()
+    {
+        lives--;
+        Debug.Log("Vidas: " + lives);
+
+        if (lives <= 0)
+        {
+            // Reinicia todo
+            SceneManager.LoadScene(gameOverScene);
+            lives = 3;
+            coins = 0;
+        }
+        else
+        {
+            // Reinicia solo el nivel actual
+            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+        }
+    }
+
+    // Reiniciar juego desde cero
+    public void ResetGame()
+    {
+        lives = 3;
+        coins = 0;
+        SceneManager.LoadScene(firstLevel);
+    }
+}
